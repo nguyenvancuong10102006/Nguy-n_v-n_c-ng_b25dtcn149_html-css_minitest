@@ -1,0 +1,59 @@
+header {
+    background-color:#C0392B;
+    width:100%;
+    height:62px;
+    display:flex;
+    color:white;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.you {
+    font-size:32px;
+}
+a {
+    font-size:20px;
+    text-decoration: none;
+    color:white;
+    padding:0px 20px;
+}
+.position {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+img {
+    width:260px;
+    height:180px;
+}
+.hon {
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.foi {
+    display:flex;
+    flex-wrap: wrap;
+    gap:20px;
+    justify-content: center;
+}
+.class {
+    background-color:#fff9f5;
+    width:260px;
+    height:280px;
+    border-radius:20px;
+    overflow: hidden;
+    text-align: center;
+}
+.bo {
+    font-size:21px;
+    font-weight:800px;
+}
+.pho {
+    font-size:25px;
+    color:#C0392B;
+}
+
+
